@@ -95,9 +95,9 @@ recorded data:
 
 * `duplicate-term`: the same term name twice in one
   attribute, ignoring case, separators, and plurals, so
-  Red, red, Reds, T-Shirt, and T Shirt all count as the
-  same term. A name ending in ss is left alone, so Glass
-  does not become Glas.
+  `Red`, `red`, and `Reds` match each other; `T-Shirt` and
+  `T Shirt` form a separate group. A name ending in `ss`
+  is left alone, so `Glass` does not become `Glas`.
 * `inconsistent-slug`: the same term name with different
   slugs in one attribute, so the two spellings point at
   different URLs.
