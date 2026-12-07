@@ -156,8 +156,10 @@ Warnings, patterns worth investigating:
 * `missing-scope`: a scope left empty, so the term was
   treated as global.
 
-The summary reports the total products across all terms,
-plus the counts of duplicate terms, empty terms,
+The summary's `Total products` adds the valid product counts
+for all terms. It does not count distinct products: a product
+assigned to multiple terms can contribute to several counts.
+The summary also counts duplicate terms, empty terms,
 inconsistent slugs, per-product attributes,
 single-product terms, and attributes with no terms. The
 per-attribute term table shows scope, term count, total
